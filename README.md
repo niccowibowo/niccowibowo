@@ -1,171 +1,53 @@
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Nicco Hartawan Wibowo</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=niccowibowo"><img src="https://www.gitskins.com/api/section/stats?username=niccowibowo&theme=github-dark&mode=dark" alt="niccowibowo's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=niccowibowo&theme=nightowl&hide_border=true&cache_seconds=86400" alt="niccowibowo's GitHub Streak"  />
+</p>
+
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=niccowibowo&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=niccowibowo&theme=github-dark&mode=dark" alt="Nicco Hartawan Wibowo's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=niccowibowo&theme=github-dark&mode=dark" alt="niccowibowo's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Nicco%20Hartawan%20Wibowo" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
+
 <div align="center">
-<img src="banner.svg" href="https://niccowibowo.github.io/Game/" alt="Banner pixel art" width="100%">
-Hi there 👋, I'M Nicco Hartawan Wibowo
- 
-**Aku adalah seorang Developer Junior yang masih di level 1 Dalam pengembangan Aplikasi atau Website disini aku masih belajar beberapa pengalaman dan lain lain**
- 
-![Status](https://img.shields.io/badge/STATUS-LEVEL_1-ffd23f?style=for-the-badge&labelColor=1b1b2f)
-![Versi](https://img.shields.io/badge/VERSI-0.1.0-2ec4b6?style=for-the-badge&labelColor=1b1b2f)
-![Lisensi](https://img.shields.io/badge/LISENSI-MIT-3a86ff?style=for-the-badge&labelColor=1b1b2f)
-![PRs](https://img.shields.io/badge/PRs-WELCOME-e63946?style=for-the-badge&labelColor=1b1b2f)
- 
-[Main Game](https://niccowibowo.github.io/Game/) · [Demo](https://niccowibowo.github.io/Game/) · [Laporkan Bug](https://github.com/USERNAME/NAMA-REPO/issues) · [Request Fitur](https://github.com/USERNAME/NAMA-REPO/issues)
- 
+  <!---->
 </div>
----
- 
-## Main Game Mini
- 
-Istirahat sebentar sebelum baca dokumentasi. Game platformer pixel ada di folder [`game/`](game/index.html), jalan langsung di browser tanpa instalasi.
- 
-| Tombol | Aksi |
-|---|---|
-| Panah kiri / kanan atau `A` / `D` | Jalan |
-| Spasi atau panah atas | Lompat (tahan lebih lama untuk lompat lebih tinggi) |
-| Injak slime | Kalahkan musuh (+100) |
-| Ambil koin | +10 |
-| Capai bendera | Menang |
- 
-Di HP, tombol layar muncul otomatis.
- 
-> GitHub tidak menjalankan JavaScript di dalam README. Karena itu game di-host lewat GitHub Pages dan di-link dari sini. Lihat bagian [Aktifkan GitHub Pages](#aktifkan-github-pages).
- 
----
- 
-## Tentang Proyek
- 
-Jelaskan di sini:
- 
-- Masalah apa yang diselesaikan proyek ini
-- Siapa yang akan memakainya
-- Apa yang membedakannya dari alternatif lain
-### Fitur
- 
-- [x] Fitur yang sudah jadi
-- [x] Fitur lain yang sudah jadi
-- [ ] Fitur yang sedang dikerjakan
-### Teknologi
- 
-![HTML5](https://img.shields.io/badge/HTML5-e34f26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572b6?style=flat-square&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-f7df1e?style=flat-square&logo=javascript&logoColor=black)
- 
-Ganti atau tambah badge sesuai stack kamu di [shields.io](https://shields.io).
- 
----
- 
-## Tampilan
- 
-<!-- Taruh screenshot di folder assets/ lalu ganti nama file di bawah -->
-<div align="center">
-  <img src="assets/screenshot.png" alt="Screenshot aplikasi" width="80%">
-</div>
----
- 
-## Mulai Cepat
- 
-### Prasyarat
- 
-- Node.js 18 atau lebih baru (hapus jika tidak dipakai)
-- Git
-### Instalasi
- 
-```bash
-# 1. Clone repositori
-git clone https://github.com/USERNAME/NAMA-REPO.git
- 
-# 2. Masuk ke folder proyek
-cd NAMA-REPO
- 
-# 3. Pasang dependensi
-npm install
- 
-# 4. Jalankan
-npm run dev
-```
- 
-### Contoh Penggunaan
- 
-```js
-// Tunjukkan contoh kode paling sederhana yang berhasil dijalankan
-import { halo } from './src/index.js';
- 
-halo('dunia');
-```
- 
----
- 
-## Struktur Folder
- 
-```text
-NAMA-REPO/
-├── assets/
-│   └── banner.svg        # banner animasi di bagian atas README
-├── game/
-│   └── index.html        # mini game, satu file
-├── src/                  # kode utama proyek
-├── README.md
-└── LICENSE
-```
- 
----
- 
-## Aktifkan GitHub Pages
- 
-Supaya game bisa dimainkan lewat link:
- 
-1. Buka repositori di GitHub, lalu **Settings → Pages**.
-2. Di **Build and deployment**, pilih **Deploy from a branch**.
-3. Pilih branch `main` dan folder `/ (root)`, lalu **Save**.
-4. Tunggu satu sampai dua menit. Game bisa dibuka di `https://USERNAME.github.io/NAMA-REPO/game/`.
-5. Ganti semua `USERNAME` dan `NAMA-REPO` di README ini dengan milik kamu.
----
- 
-## Kustomisasi Game
- 
-Semua pengaturan level ada di bagian `LEVEL` pada `game/index.html`:
- 
-| Variabel | Fungsi |
-|---|---|
-| `gaps` | Posisi lubang di tanah, format `[kolomAwal, kolomAkhir]` |
-| `plats` | Platform melayang, format `[kolomAwal, kolomAkhir, baris]` |
-| `enemyCols` | Kolom tempat slime muncul |
-| `HERO`, `SLIME` | Sprite karakter, satu huruf per piksel, warna ada di `PAL` |
- 
-Ingin karakter sendiri? Ubah teks pada `HERO` dan `PAL`, simpan, lalu refresh browser.
- 
----
- 
-## Roadmap
- 
-- [ ] Tambah level 2
-- [ ] Tambah musik dan efek suara 8-bit
-- [ ] Papan skor tertinggi
-Lihat [issues](https://github.com/USERNAME/NAMA-REPO/issues) untuk daftar lengkap fitur yang diusulkan.
- 
----
- 
-## Kontribusi
- 
-Kontribusi sangat diterima.
- 
-1. Fork repositori ini
-2. Buat branch fitur: `git checkout -b fitur/nama-fitur`
-3. Commit perubahan: `git commit -m "Tambah nama-fitur"`
-4. Push ke branch: `git push origin fitur/nama-fitur`
-5. Buka Pull Request
----
- 
-## Lisensi
- 
-Dirilis dengan lisensi MIT. Lihat [`LICENSE`](LICENSE) untuk detailnya.
- 
-## Kontak
- 
-**Nama Kamu** · [@USERNAME](https://github.com/USERNAME) · email@contoh.com
- 
-<div align="center">
-**GAME OVER? Beri bintang di atas untuk lanjut main.**
- 
-</div>
- 
+
+<p align="center"><sub>Nicco Hartawan Wibowo</sub></p>
+
+<p align="center"><sub>Nicco Hartawan Wibowo · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=niccowibowo">GitSkins</a></sub></p>
